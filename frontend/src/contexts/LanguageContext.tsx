@@ -20,6 +20,7 @@ const translations: Record<Language, Record<string, string>> = {
     items: "Items",
     expenses: "Expenses",
     payments: "Payments",
+    transactions: "Transactions",
     reports: "Reports",
     
     // Dashboard
@@ -135,6 +136,7 @@ const translations: Record<Language, Record<string, string>> = {
     items: "सामानहरू",
     expenses: "खर्च",
     payments: "भुक्तानी",
+    transactions: "लेनदेनहरू",
     reports: "रिपोर्टहरू",
     
     // Dashboard
